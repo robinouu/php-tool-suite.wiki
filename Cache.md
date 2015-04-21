@@ -1,3 +1,3 @@
-<h3>cache($name, $cb, $expire)</h3><p>Cache a buffer into a JSON file, up to the specified expiration date.
-</p><ul><li><strong>$name</strong> (<em>string</em>) :  the name of cached variable</li><li><strong>$cb</strong> (<em>callable</em>) :  the function to call. Output will be sent to the JSON file.</li><li><strong>$expire</strong> (<em>string</em>) :  The expiration timestamp. +1 month by default.</li></ul><h3>cache_dir()</h3><p>Get the default cache directory
+<h3>cache($name, $data, $expire)</h3><p>Cache data into a file, up to the specified expiration date.
+</p><ul><li><strong>$name</strong> (<em>string</em>) :  the name of cached variable</li><li><strong>$data</strong> (<em>mixed|callable</em>) :  the data to cache. It can also be the return of a callback.</li><li><strong>$expire</strong> (<em>string</em>) :  The expiration timestamp. +1 month by default.</li></ul><p>Returns </p>mixed The cached data.<h3>cache_dir()</h3><p>Get the default cache directory
 </p><p>Returns </p>string the default cache directory
