@@ -21,9 +21,10 @@
 </p><p>Returns </p>array An array of tables that exist in database.<h3>sql_quote($value, $column_or_table)</h3><p>Converts a value to its SQL representation.
 </p><ul><li><strong>$value</strong> (<em>mixed</em>) :  The value to convert.</li><li><strong>$column_or_table</strong> (<em>boolean</em>) :  If set to TRUE, sanitize the string to accept a column or table name.</li></ul><p>Returns </p>mixed Returns the SQL representation of a value. If the value is NULL, returns 'NULL'. Otherwhise, PDO::quote is used.<h3>sql_describe($table)</h3><p>Describes a table.
 </p><ul><li><strong>$table</strong> (<em>string</em>) :  The table to describe.</li></ul><p>Returns </p>array Returns the table description (Column name, column type, Nullable, Key type, Default value, Extra)<h3>sql_table_exists($table)</h3><p>Checks if the table exists in the database.
-</p><ul><li><strong>$table</strong> (<em>string</em>) :  The table to check for existence.</li></ul><p>Returns </p>boolean Returns TRUE if the table exists. FALSE otherwise.<h3>sql_create_table($table, $options)</h3><p>Creates a table in database
-</p><ul><li><strong>$table</strong> (<em>string</em>) :  The table to create. It will automatically be prefixed.</li><li><strong>$options</strong> (<em>array</em>) :  The table configuration
+</p><ul><li><strong>$table</strong> (<em>string</em>) :  The table to check for existence.</li></ul><p>Returns </p>boolean Returns TRUE if the table exists. FALSE otherwise.<h3>sql_create_table($options)</h3><p>Creates a table in database
+</p><ul><li><strong>$options</strong> (<em>array</em>) :  The table configuration
 <ul>
+<li>name string The table to create. It will automatically be prefixed.</li>
 <li>hasID boolean If set to TRUE, an 'id' primary column with auto-increment behaviour will be inserted at the beginning of the table. TRUE by default.</li>
 <li>columns array The columns to add to the table. Example : <pre><code>array('username VARCHAR(255) NOT NULL UNIQUE');</code></pre></li>
 <li>primaryKeys array An array of column names to use for primary keys.</li>
