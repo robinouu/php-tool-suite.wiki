@@ -12,6 +12,6 @@
 <li>file string Used by gettext method, the translation filename to load (without the extension)</li>
 <li>codeset string Used by gettext method, 'UTF-8' by default. Change it if you have set a custom locale codeset</li>
 <li>translations array Used by array method, an array of translations (the key contains the context, the value contains the translation).</li>
-</ul></li></ul><h3>t($context)</h3><p>Translates a string using current translation method
-</p><ul><li><strong>$context</strong> (<em>string</em>) :  The string to translate</li></ul><p>Returns </p>string The translated string or the context string if not found.<h3>__()</h3><p>An alias of t() for compatibility purpose
+</ul></li></ul><h3>t($context, $args)</h3><p>Translates a string using current translation method
+</p><ul><li><strong>$context</strong> (<em>string</em>) :  The string to translate</li><li><strong>$args</strong> (<em>array</em>) :  The argument to use for that string. This method works in fact like vsprintf() for translated strings.</li></ul><p>Returns </p>string The translated string or the context string if not found.<h3>__()</h3><p>An alias of t() for compatibility purpose
 </p>
