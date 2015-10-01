@@ -15,7 +15,7 @@
 <pre><code>array('column1' => 'value1', 'column2' => 'value2')</code></pre></li></ul><p>Returns </p>boolean TRUE if the data has been inserted in the table. FALSE otherwise.<h3>sql_update($table, $fields, $where)</h3><p>Updates rows in database.
 </p><ul><li><strong>$table</strong> (<em>string</em>) :  The table name where to insert data. It will automatically be prefixed.</li><li><strong>$fields</strong> (<em>array</em>) :  An associative array containing the columns to update
 <pre><code>array('column1' => 'value1', 'column2' => 'value2')</code></pre></li><li><strong>$where</strong> (<em>string</em>) :  An optional SQL filter. You can use sql_logic() to prepare your conditions.</li></ul><p>Returns </p>boolean TRUE if the data has been updated in the table. FALSE otherwise.<h3>sql_delete($table, $where)</h3><p>Deletes rows from database.
-</p><ul><li><strong>$table</strong> (<em>string</em>) :  The table name where to delete data. It will automatically be prefixed.</li><li><strong>$where</strong> (<em>string</em>) :  An optional SQL filter. You can use sql_logic() to prepare your conditions.</li></ul><p>Returns </p>boolean TRUE if the data has been delete from the table. FALSE otherwise.<h3>sql_truncate_table($table)</h3><p>Truncates a table.
+</p><ul><li><strong>$table</strong> (<em>string</em>) :  The table name where to delete data. It will automatically be prefixed.</li><li><strong>$where</strong> (<em>string</em>) :  An optional SQL filter. You can use sql_logic() to prepare your conditions.</li></ul><p>Returns </p>boolean TRUE if the data has been delete from the table. FALSE otherwise.<h3>sql_truncate($table)</h3><p>Truncates a table.
 </p><ul><li><strong>$table</strong> (<em>string</em>) :  The table to truncate. It will automatically be prefixed.</li></ul><p>Returns </p>boolean TRUE if the table has been truncated. FALSE otherwise.<h3>sql_delete_table($table)</h3><p>Deletes a table.
 </p><ul><li><strong>$table</strong> (<em>string</em>) :  The table to delete. It will automatically be prefixed.</li></ul><p>Returns </p>boolean TRUE if the table has been deleted. FALSE otherwise.<h3>sql_delete_tables($foreignKeyCheck, $table)</h3><p>Deletes multiple tables.
 </p><ul><li><strong>$foreignKeyCheck</strong> (<em>boolean</em>) :  By default, and if set to FALSE, foreign key checks will be ignored.</li><li><strong>$table</strong> (<em>array</em>) :  The tables to delete. They will automatically be prefixed. By default, and if set to NULL, all tables are deleted.</li></ul><p>Returns </p>boolean TRUE if the tables have been deleted. FALSE otherwise.<h3>sql_list_tables()</h3><p>Lists all tables from the current database.
@@ -34,7 +34,7 @@
 'user_id' => 'user(id)',
 'news_id' => array('name' => 'FK_news_ref', 'ref' => 'news(id)')
 );</pre></code></li>
-<li>collation string The collation to use. 'utf8_general_ci' by default.</li>
+<li>collation string The collation to use. 'utf8_bin' by default.</li>
 <li>engine string The engine to use. 'InnoDB' is used by default or when foreign keys have been set.</li>
 </ul></li></ul><p>Returns </p>boolean Returns TRUE if the table has been created. FALSE otherwise.<h3>sql_driver()</h3><p>Returns the current PDO driver.
 </p><p>Returns </p>boolean Returns TRUE if the table has been created. FALSE otherwise.
