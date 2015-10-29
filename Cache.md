@@ -1,2 +1,2 @@
-<h3>cache($filepath, $data, $expire)</h3><p>Cache data into a file, up to the specified expiration date.
-</p><ul><li><strong>$filepath</strong> (<em>string</em>) :  The cached file path.</li><li><strong>$data</strong> (<em>mixed|callable</em>) :  the data to cache. It can also be the return of a callback.</li><li><strong>$expire</strong> (<em>string</em>) :  The expiration timestamp. +1 month by default.</li></ul><p>Returns </p>mixed The cached data.
+<h3>cache_set($resourceID, $data, $expire)</h3><p>Cache data into memory if memcached is installed, or into a JSON file by default.
+</p><ul><li><strong>$resourceID</strong> (<em>string</em>) :  string the resource identifier</li><li><strong>$data</strong> (<em>mixed|callable</em>) :  the data to cache.</li><li><strong>$expire</strong> (<em>string</em>) :  The expiration timestamp. +1 month by default.</li></ul><p>Returns </p>mixed The cached data.
