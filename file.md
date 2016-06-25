@@ -1,4 +1,4 @@
-<h2>file.inc.php</h2><p>File</p><hr /><h3>csv_write</h3><p><i>Writes a CSV file using array data</i></p><p><strong>Parameters :</strong></p><ul><li>string $filepath The csv filepath where to write data</li><li>array $data The datas to write, formatted like this :
+<h2>file.inc.php</h2><p>File</p><hr /><h3>json_load</h3><p><i>Loads a JSON object from file</i></p><p><strong>Parameters :</strong></p><ul><li>string $filename The JSON file path to load</li></ul><p><strong>Returned value : </strong>array The JSON object<br /></p><hr /><h3>json_save</h3><p><i>Saves a JSON object in a file</i></p><p><strong>Parameters :</strong></p><ul><li>string $filename The JSON file to save into.</li><li>array $data The data to save. Must be an array.</li></ul><p><strong>Returned value : </strong>TRUE if saved correctly, FALSE otherwise.<br /></p><hr /><h3>csv_write</h3><p><i>Writes a CSV file using array data</i></p><p><strong>Parameters :</strong></p><ul><li>string $filepath The csv filepath where to write data</li><li>array $data The datas to write, formatted like this :
 <pre>
 <code>
 $data = array(
