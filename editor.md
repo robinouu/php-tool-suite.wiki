@@ -1,1 +1,0 @@
-<h2>editor.inc.php</h2><p>Editor</p>
