@@ -1,1 +1,2 @@
-<h2>log.inc.php</h2><p>Logger</p>
+<h2>log.inc.php</h2><p>Logger</p><hr /><h3>log_handler</h3><p><i>Handles the datas that are injected through log methods.
+You can create advanced log files, or inline ones.</i></p><p><strong>Parameters :</strong></p><ul><li>callable $callback The callback to use when having data from logger.</li></ul><hr /><h3>log_var</h3><p><i>Logs a variable in the shell or in HTML format (it uses is_cli() internally)</i></p><p><strong>Returned value : </strong>type<br /></p>
