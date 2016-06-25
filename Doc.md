@@ -1,3 +1,1 @@
-<h3>doc_from_dir()</h3><p>Returns the tokens generated from a directory
-</p><p>Returns </p>array The documentation tokens.<h3>doc_from_file()</h3><p>Returns the tokens generated from a file
-</p><p>Returns </p>array The documentation tokens.
+<h2>doc.inc.php</h2><p>Doc helpers</p><hr /><h3>doc_from_dir</h3><p><i>Returns the tokens generated from a directory</i></p><p><strong>Parameters :</strong></p><ul><li>$dirpath string The path to explore.s</li><li>$exclude string An optional array of paths to ignore.</li></ul><p><strong>Returned value : </strong>array The documentation tokens.<br /></p><hr /><h3>doc_from_file</h3><p><i>Returns the tokens generated from a file</i></p><p><strong>Parameters :</strong></p><ul><li>$filepath string The filepath.</li></ul><p><strong>Returned value : </strong>array The documentation tokens.<br /></p>

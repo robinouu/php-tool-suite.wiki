@@ -1,0 +1,21 @@
+<h2>html.inc.php</h2><p>HTML Helpers</p><hr /><h3>dom</h3><p><i>Parse an HTML string into DOM.
+It's just a wrapper around the <a href="http://simplehtmldom.sourceforge.net/" target="_blank">simplehtmldom</a> string parser.</i></p><p><strong>Parameters :</strong></p><ul><li>string $html The HTML string to parse.</li></ul><p><strong>Returned value : </strong>a DOM representation of the HTML data<br /></p><hr /><h3>stylesheet</h3><p><i>Returns an HTML stylesheet link tag</i></p><p><strong>Parameters :</strong></p><ul><li>array $attrs The link tag attributes ('src', 'media'...)</li></ul><p><strong>Returned value : </strong>an HTML stylesheet link
+<link rel="stylesheet" type="text/css" src="jquery.min.css" /><br /></p><hr /><h3>javascript</h3><p><i>Returns an HTML external javascript tag</i></p><p><strong>Parameters :</strong></p><ul><li>array $attrs The script tag attributes ('src', 'defer', 'async'...)</li></ul><p><strong>Returned value : </strong>an HTML external javascript tag
+<script type="text/javascript" src="jquery.min.js"></script><br /></p><hr /><h3>html5</h3><p><i>Returns a minimal template of an HTML 5 valid page</i></p><p><strong>Parameters :</strong></p><ul><li>array $options The page options
+<ul>
+<li>title string The page title</li>
+<li>meta array An array of meta key/value pairs</li>
+<li>lang string The page lang. Default to current_lang()</li>
+<li>stylesheets string Appends stylesheets tags to the head</li>
+<li>scripts string Appends scripts tags to the end of the body</li>
+<li>body string The page content</li>
+</ul></li></ul><p><strong>Returned value : </strong>string The HTML 5 template.<br /></p><hr /><h3>menu</h3><p><i>Returns an HTML representation of a menu.</i></p><p><strong>Parameters :</strong></p><ul><li>array $items The menu items. If the array is associative, creates hyperlinks for values.</li><li>array $attrs The ul attributes.</li><li>callable $callback An optional callback to use to print the items content.</li><li>boolean $isNav If set to TRUE, wraps the menu with a navigation ARIA role on a nav tag.</li></ul><p><strong>Returned value : </strong>An HTML representation of a menu<br /></p><hr /><h3>br</h3><p><i></i></p><p><strong>Returned value : </strong>'<br />'<br /></p><hr /><h3>hr</h3><p><i></i></p><p><strong>Returned value : </strong>'<hr />'<br /></p><hr /><h3>tag</h3><p><i>Returns an HTML tag</i></p><p><strong>Parameters :</strong></p><ul><li>string $tag The tag name.</li><li>string $content The tag content.</li><li>array $attrs The tag attributes</li><li>boolean $inline If TRUE if specified, the HTML inline format will be used. (for tags like link,br,hr...)</li></ul><p><strong>Returned value : </strong>a properly formatted HTML tag<br /></p><hr /><h3>title</h3><p><i>Returns an HTML title (hn)</i></p><p><strong>Parameters :</strong></p><ul><li>string $content The content of the hn</li><li>int $level The hn hierarchy level (1-6)</li><li>array $attrs The hn attributes</li></ul><p><strong>Returned value : </strong>The hn title tag<br /></p><hr /><h3>text</h3><p><i>Encodes a text to its HTML representation</i></p><p><strong>Parameters :</strong></p><ul><li>string $content The text content</li></ul><p><strong>Returned value : </strong>The HTML representation of a text.<br /></p><hr /><h3>p</h3><p><i></i></p><p><strong>Returned value : </strong>a <p> paragraph<br /></p><hr /><h3>attrs</h3><p><i>Returns an HTML tag attributes.</i></p><p><strong>Parameters :</strong></p><ul><li>array $attrs The attributes with their respective string values.</li></ul><p><strong>Returned value : </strong>string an HTML list of attributes, joined by spaces.<br /></p><hr /><h3>table</h3><p><i>Returns a valid W3C/WCAG table</i></p><p><strong>Parameters :</strong></p><ul><li>$options
+<ul>
+<li>caption string</li>
+<li>body array|string </li>
+<li>meta array An array of meta key/value pairs</li>
+<li>lang string The page lang. Default to current_lang()</li>
+<li>stylesheets string Appends stylesheets tags to the head</li>
+<li>scripts string Appends scripts tags to the end of the body</li>
+<li>body string The page content</li>
+</ul></li></ul>
