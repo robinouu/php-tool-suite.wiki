@@ -1,7 +1,8 @@
 <h2>doc.inc.php</h2><p>This package can manage the process of generating a PHP documentation from phpDoc syntax convention.
 
 So, you can create a minimal documentation from this code :
-```$doc = doc_from_dir("src");
+```php
+$doc = doc_from_dir("src");
 foreach( $doc as $element ){
 if( isset($element['summary']) ){
 print $element['summary'] . br();
