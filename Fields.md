@@ -50,13 +50,17 @@ A textfield specific to email validation.
 
 ```php
 $email = new EmailField(array('name' => 'email'));
-```</i></p><hr /><h3>PhoneField</h3><hr /><h3>__construct</h3><p><i>class PhoneField extends TextField
+```
 
-A phone field (handles international validation).
+Emails are validated according to RFCs 5321, 5322 and others.</i></p><hr /><h3>PhoneField</h3><hr /><h3>__construct</h3><p><i>class PhoneField extends TextField
+
+A phone field.
 
 ```php
 $mobile = new PhoneField(array('name' => 'mobile'));
-```</i></p><hr /><h3>DateField</h3><hr /><h3>__construct</h3><p><i>class DateField extends TextField
+```
+
+It handles international validation</i></p><hr /><h3>DateField</h3><hr /><h3>__construct</h3><p><i>class DateField extends TextField
 
 A date field (handles international validation).
 
