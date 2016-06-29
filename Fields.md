@@ -42,7 +42,9 @@ A password field.
 
 ```php
 $password = new PasswordField(array('name' => 'password', 'required' => true, 'minlength' => 6));
-```</i></p><hr /><h3>EmailField</h3><hr /><h3>__construct</h3><p><i>class EmailField extends TextField
+```
+
+Validatation is inherited from textfield validator.</i></p><hr /><h3>EmailField</h3><hr /><h3>__construct</h3><p><i>class EmailField extends TextField
 
 A textfield specific to email validation.
 
