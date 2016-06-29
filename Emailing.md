@@ -22,6 +22,6 @@ You can also send raw mails (pure text) with setting the html variable to false 
 <li>subjet : string The email subject</li>
 <li>charset : string The email charset (utf-8 by default)</li>
 <li>content : string The message to send</li>
-<li>files : array The file attachments</li>
+<li>attachments : array The file attachments</li>
 <li>html : bool Is the content an HTML template ? TRUE by default.</li>
 </ul></li></ul><p><strong>Returned value : </strong>type<br /></p>
