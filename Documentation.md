@@ -1,12 +1,12 @@
 <h2>doc.inc.php</h2><p>This&nbsp;package&nbsp;can&nbsp;manage&nbsp;the&nbsp;process&nbsp;of&nbsp;generating&nbsp;a&nbsp;PHP&nbsp;documentation&nbsp;from&nbsp;phpDoc&nbsp;syntax&nbsp;convention.
 
 So,&nbsp;you&nbsp;can&nbsp;create&nbsp;a&nbsp;minimal&nbsp;documentation&nbsp;from&nbsp;this&nbsp;code&nbsp;:
-<pre><code>$doc&nbsp;=&nbsp;doc_from_dir("src");
+```$doc&nbsp;=&nbsp;doc_from_dir("src");
 foreach(&nbsp;$doc&nbsp;as&nbsp;$element&nbsp;){
 if(&nbsp;isset($element['summary'])&nbsp;){
 print&nbsp;$element['summary']&nbsp;.&nbsp;br();
 }
-}</code></pre>
+}```
 
 It&nbsp;parses&nbsp;the&nbsp;code&nbsp;into&nbsp;array('param'&nbsp;=>&nbsp;'value')&nbsp;arrays&nbsp;of&nbsp;tokens&nbsp;($doc).
 After&nbsp;that,&nbsp;you&nbsp;browse&nbsp;the&nbsp;documentation&nbsp;tokens&nbsp;and&nbsp;display&nbsp;their&nbsp;summary.
