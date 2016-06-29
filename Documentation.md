@@ -7,7 +7,9 @@ foreach( $doc as $element ){
 if( isset($element['summary']) ){
 print $element['summary'] . br();
 }
-}```
+}
+```
+
 It parses the code into array('param' => 'value') arrays of tokens ($doc).
 After that, you browse the documentation tokens and display their summary.
 
