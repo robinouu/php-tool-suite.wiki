@@ -1,12 +1,12 @@
 <h2>doc.inc.php</h2><p>This package can manage the process of generating a PHP documentation from phpDoc syntax convention.
 
 So, you can create a minimal documentation from this code :
-$doc = doc_from_dir("src");
+```$doc = doc_from_dir("src");
 foreach( $doc as $element ){
 if( isset($element['summary']) ){
 print $element['summary'] . br();
 }
-}
+}```
 It parses the code into array('param' => 'value') arrays of tokens ($doc).
 After that, you browse the documentation tokens and display their summary.
 
