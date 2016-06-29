@@ -4,6 +4,7 @@ To send an HTML email :
 ```php
 $content = '<p><strong>Hello World !</strong></p>';
 email(array('to' => array('email1@tld.com', 'email2@tld.com'), 'from' => 'sender@tld.com', 'content' => $content));
+```
 
 Attached files :
 ```php
