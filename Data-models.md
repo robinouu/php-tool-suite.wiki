@@ -28,18 +28,3 @@ $userModel
 ->commit();
 $users = $userModel->get();
 ```
-
-They have ORM features like where, using, join, orderBy, groupBy, limit, offset methods.<hr /><h3>getTableName</h3>Gets the model table name<p><strong>Parameters :</strong></p><ul><li>string $modelName The model name</li></ul><p><strong>Returned value : </strong>string The model table name<br /></p><hr /><h3>getField</h3>Gets a field from the schema.<p><strong>Parameters :</strong></p><ul><li>string $name The field identifier</li></ul><p><strong>Returned value : </strong>Field A field instance.<br /></p><hr /><h3>getFields</h3>Gets all the field from the model<p><strong>Returned value : </strong>array An array of fields<br /></p><hr /><h3>generateField</h3>Generates an HTML representation of a field<p><strong>Parameters :</strong></p><ul><li>Field $field The field to display</li></ul><p><strong>Returned value : </strong>string The HTML content to display.<br /></p><hr /><h3>generateFields</h3>Generates multiple fields<p><strong>Parameters :</strong></p><ul><li>array $fields The fields to display</li><li>callable $callback A callback to use to generate the HTML</li></ul><p><strong>Returned value : </strong>string The HTML content to display<br /></p><hr /><h3>crud</h3>Sets CRUD routes for the model.<p><strong>Parameters :</strong></p><ul><li>array $options The CRUD options :
-<ul>
-<li>'route' : the prefix to add to CRUD routes</li>
-<li>'method' : the CRUD form method</li>
-<li>'sqlPrefix' : a sql prefix to use for the model</li>
-</ul>
-
-The routes generated are :
-/model/create
-/model/read
-/model/edit/[0-9]+
-/model/delete
-
-They take care of insertion and deletion operations as well as the data validation.</li></ul>
