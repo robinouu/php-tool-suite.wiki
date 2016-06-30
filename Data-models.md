@@ -18,6 +18,3 @@ The schema class can then create models using :
 ```php
 $userModel = $schema->getModel('user');
 ```
-
-See below for the Schema available methods.<hr /><h3>Model</h3><hr /><h3>getModel</h3>Gets the model from the schema data.<p><strong>Parameters :</strong></p><ul><li>string $model The model name</li></ul><p><strong>Returned value : </strong>Model A model instance.<br /></p><hr /><h3>Model</h3><hr /><h3>truncateTables</h3>Truncates all the tables associated to the schema data.<p><strong>Returned value : </strong>bool TRUE if the tables were truncated correctly, FALSE otherwise.<br /></p><hr /><h3>Model</h3><hr /><h3>destroyTables</h3>Destroys all the tables associated to the schema data.<p><strong>Returned value : </strong>bool TRUE if the tables were destroyed correctly, FALSE otherwise.<br /></p><hr /><h3>Model</h3><hr /><h3>generateTables</h3>Generates all the tables associated with the schema data.<p><strong>Returned value : </strong>TRUE if all the tables have been correctly created, FALSE otherwise.<br /></p><hr /><h3>Model</h3><hr /><h3>__construct</h3><h2>Models</h2>
-Models are the way to handle data validation and read/write operations on the database
