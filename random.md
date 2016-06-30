@@ -1,1 +1,1 @@
-<h2>random.inc.php</h2><p>Random</p>
+<h2>random.inc.php</h2>Random

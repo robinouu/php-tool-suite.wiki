@@ -1,4 +1,4 @@
-<h2>mail.inc.php</h2><p>In this package, you will find methods to handle emails.
+<h2>mail.inc.php</h2>In this package, you will find methods to handle emails.
 
 To send an HTML email :
 
@@ -15,7 +15,7 @@ $files = array(array('filename' => 'DownloadedData.csv', data' => file_get_conte
 email(array('to' => 'email1@tld.com', 'from' => 'sender@tld.com', 'content' => $content, 'attachments' => $files));
 ```
 
-You can also send raw mails (pure text) with setting the html variable to false in the options array.</p><hr /><h3>email</h3><p><i>Sends an email to one or multiple targets</i></p><p><strong>Parameters :</strong></p><ul><li>array $options
+You can also send raw mails (pure text) with setting the html variable to false in the options array.<hr /><h3>email</h3>Sends an email to one or multiple targets<p><strong>Parameters :</strong></p><ul><li>array $options
 <ul>
 <li>to : string|array An email list to receive the mail</li>
 <li>from : string|array An email list from which the mail was sent</li>
