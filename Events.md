@@ -44,7 +44,6 @@ on('error', $errFunc = function () { }, 1);
 off('error', null, 1);
 off('error', $errorFunc);
 off('error');
-
 ```
 
 You can unregister callbacks by priority, or by a specific callback, or by name.</i></p><p><strong>Parameters :</strong></p><ul><li>string $name The event name.</li><li>callable $callback A callback that will be unregistered.</li><li>int $priority An optional priority value of execution to search for.</li></ul>
