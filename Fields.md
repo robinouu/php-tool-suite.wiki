@@ -18,7 +18,7 @@ $message = new TextField(array('name' => 'message', 'maxlength' => -1));
 ```
 
 Attributes :
-value, id, name, readonly, required, placeholder, disabled, hidden</i></p><hr /><h3>NumberField</h3><hr /><h3>__construct</h3><p><i>class NumberField extends TextField
+value, id, name, readonly, required, placeholder, disabled, hidden, class</i></p><hr /><h3>NumberField</h3><hr /><h3>__construct</h3><p><i>class NumberField extends TextField
 
 The number field is specific for integer and floating values.
 
@@ -87,6 +87,7 @@ $created_at = new DateTimeField(array('name' => 'created_at'));
 
 Attributes :
 format</i></p><hr /><h3>TimeField</h3><hr /><h3>__construct</h3><p><i>class TimeField extends DateField
+
 
 A time field (H:i:s by defult)
 
