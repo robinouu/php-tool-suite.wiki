@@ -3,7 +3,8 @@
 This package handles SQL operations on MySQL databases.<hr /><h3>sql_connect</h3>Connects to an SQL database using PDO, or returns the current PDO object if already connected
 ```php
 sql_connect(array('db' => 'cms'));
-```<p><strong>Parameters :</strong></p><ul><li>array $options The connection options
+```
+&nbsp;<p><strong>Parameters :</strong></p><ul><li>array $options The connection options
 <ul>
 <li>host string The host. '127.0.0.1' by default.</li>
 <li>db string The SQL database to connect to.</li>
