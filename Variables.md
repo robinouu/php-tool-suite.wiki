@@ -13,12 +13,14 @@ var_set('db/host', '127.0.0.1');
 
 To get a variable value :
 ```php
-$dbHost = var_get('db/host', 'localhost');  // returns 'localhost' if 'db/host' not found in data.
+$dbHost = var_get('db/host', 'localhost');  // returns 'localhost' if 'db/host' has not been found in data.
 ```
 
 If you want to make the variable persistent between requests :
+```php
 session_var_set('is_logged', true);
 session_var_get('is_logged');
+```
 
 If you want to set cookie variables :
 ```php
