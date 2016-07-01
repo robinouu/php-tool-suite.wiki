@@ -23,6 +23,7 @@ on('event', function (){
 return 'a';
 }, 1);
 ```
+
 You can also pass multiple variables to your callback.<p><strong>Parameters :</strong></p><ul><li>string $name The event name.</li><li>callable $callback A callback that will be executed on event_do call.</li><li>int $priority An optional priority value of execution.</li></ul><hr /><h3>trigger</h3>Executes a event.
 
 ```php
@@ -40,7 +41,6 @@ Callbacks are sorted by ascendant priority (from -PHP_INT_MAX to PHP_INT_MAX), a
 
 ```php
 on('error', $errFunc = function () { }, 1);
-
 off('error', null, 1);
 off('error', $errorFunc);
 off('error');
