@@ -28,16 +28,18 @@ You can also pass multiple variables to your callback.<p><strong>Parameters :</s
 
 ```php
 on('error', function ($err) { print '[Error] ' . $err; die; })
-trigger('error', 'Division by zero.');
+trigger('error', 'Division by zero.')
 ```
 
-Callbacks are sorted by ascendant priority (from -PHP_INT_MAX to PHP_INT_MAX), and stacked by calling order.<p><strong>Parameters :</strong></p><ul><li>string $name The event name.</li><li>mixed $args Arbitrary arguments that will be passed to each callback</li></ul><p><strong>Returned value : </strong>mixed Hook result values are merged like this :
+Event results are merged like this :
 <ul>
 <li>Strings are concatenated each other.</li>
 <li>Numeric values are added each other.</li>
 <li>Boolean values use the AND logical operation.</li>
 <li>Arrays use recursive merging</li>
-</ul><br /></p><hr /><h3>off</h3>Unregisters an event or a specific callback.
+</ul>
+
+Callbacks are sorted by ascendant priority (from -PHP_INT_MAX to PHP_INT_MAX), and stacked by calling order.<p><strong>Parameters :</strong></p><ul><li>string $name The event name.</li><li>mixed $args Arbitrary arguments that will be passed to each callback</li></ul><p><strong>Returned value : </strong>mixed Hook result values are merged like this :<br /></p><hr /><h3>off</h3>Unregisters an event or a specific callback.
 
 ```php
 on('error', $errFunc = function () { }, 1);
