@@ -1,0 +1,1 @@
+This code is distributed under BSD v3 license. Feel free to contribute.
