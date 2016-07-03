@@ -1,1 +1,1 @@
-<h2>date.inc.php</h2>Date / Time<hr /><h3>format_date</h3>Formats a date using the specified format<p><strong>Parameters :</strong></p><ul><li>string $date The date string (see strtotime)</li><li>string $format The format string (see strftime)</li></ul>
+<h1>DateTime</h1>Date / TimeFormats a date using the specified format<p><strong>Parameters :</strong></p><ul><li>string $date The date string (see strtotime)</li><li>string $format The format string (see strftime)</li></ul>
